@@ -755,6 +755,15 @@ html[data-theme=dark] #app .personal-card input,html[data-theme=dark] #app .pers
 html[data-theme=dark] #app .security-note{background:#15294a;border-color:#2f4f7f;color:#e8f0ff}
 html[data-theme=dark] #app .security-note>span{background:#1e3a6b;color:#93c5fd}
 html[data-theme=dark] #app .security-note p{color:#a8b7ce}
+
+/* Bảng từ vựng: ô tick tròn, nút loa và nút xóa cùng một hàng */
+#app #body input[type=checkbox]{appearance:none;-webkit-appearance:none;width:22px;height:22px;margin:0;border:2px solid #94a3b8;border-radius:50%;background:var(--card);display:inline-grid;place-content:center;vertical-align:middle;cursor:pointer;transition:background .15s,border-color .15s}
+#app #body input[type=checkbox]:checked{background:#23b26d;border-color:#23b26d}
+#app #body input[type=checkbox]:checked::after{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+#app #body input[type=checkbox]:focus-visible{outline:3px solid rgba(96,165,250,.55);outline-offset:2px}
+#app #body td:last-child{width:1%;white-space:nowrap;text-align:right}
+#app #body td:last-child button{display:inline-block;vertical-align:middle}
+#app #body td:last-child button+button{margin-left:8px}
 </style>
 </head>
 <body>
@@ -957,7 +966,7 @@ html[data-theme=dark] #app .security-note p{color:#a8b7ce}
   <div class="panel vocabulary-editor">
  <div class="notes-tabs set-tabs" id="setTabs"><button type="button" class="active" data-set-tab="list">Danh sách</button><button type="button" data-set-tab="cards">Flashcard</button></div>
     <div id="setList">
- <div class="lh2" id="listTop"><h2 style="margin:0">Vocabulary</h2><span id="stat"></span><input id="search" placeholder="Tìm từ vựng trong bộ này">
+ <div class="lh2" id="listTop"><h2 style="margin:0">Vocabulary</h2><input id="search" placeholder="Tìm từ vựng trong bộ này">
       <button id="imp" class="sec">Import Excel/CSV</button><input id="file" type="file" accept=".xlsx,.xls,.csv,.txt" hidden><button id="expCsv" class="sec">Xuất CSV</button><button id="copyVocab" class="sec" type="button">Copy từ vựng</button>
     </div>
     <div class="notes-tabs" id="statusTabs" style="margin:0 0 12px;width:fit-content"><button type="button" class="active" data-st="all">Tất cả <b id="stAll">0</b></button><button type="button" data-st="no">Chưa thuộc <b id="stNo">0</b></button><button type="button" data-st="yes">Đã thuộc <b id="stYes">0</b></button></div>
@@ -1468,7 +1477,7 @@ function render(){
   delCell.append(sp,del);tr.append(chkCell,cell(w,"term"),cell(w,"reading"),cell(w,"meaning"),cell(w,"example"),delCell);body.append(tr);
  });
  const all=scope(),n=all.filter(w=>w.learned).length;
- $("stat").textContent=`${all.length} từ vựng · ${n} đã thuộc · đang hiển thị ${list.length}`;
+ 
  $("stAll").textContent=all.length;$("stNo").textContent=all.length-n;$("stYes").textContent=n;
  document.querySelectorAll("[data-st]").forEach(b=>b.classList.toggle("active",b.dataset.st===stFilter));
  if(setTab==="cards")fcRender();
@@ -1950,5 +1959,58 @@ setTheme(th);
 })();
 </script>
 
+<style>
+/* Danh sách lựa chọn kiểu liquid glass */
+.lg-pop{position:fixed;z-index:2147483000;box-sizing:border-box;display:flex;flex-direction:column;gap:3px;padding:7px;overflow-y:auto;overscroll-behavior:contain;border-radius:20px;border:1px solid rgba(255,255,255,.9);background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(232,241,255,.68));-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1.5px 0 #fff,0 16px 38px rgba(30,64,175,.20);font-family:var(--font);animation:lg-in .16s ease-out}
+.lg-pop button{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin:0;padding:10px 14px;border:0;border-radius:14px;background:transparent;color:#17233f;font:600 14px/1.35 var(--font);text-align:left;cursor:pointer}
+.lg-pop button:hover,.lg-pop button:focus-visible{outline:none;background:rgba(96,165,250,.18)}
+.lg-pop button[aria-selected=true]{background:linear-gradient(180deg,#5b9cf8,#2f6fec);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 5px 12px rgba(37,99,235,.28)}
+.lg-pop button[aria-selected=true]::after{content:"✓"}
+.lg-pop button:disabled{opacity:.45;cursor:not-allowed}
+html[data-theme=dark] .lg-pop{border-color:rgba(255,255,255,.18);background:linear-gradient(160deg,rgba(40,52,80,.86),rgba(18,26,46,.80));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 16px 38px rgba(0,0,0,.5)}
+html[data-theme=dark] .lg-pop button:not([aria-selected=true]){color:#e8eefc}
+@keyframes lg-in{from{opacity:0;transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.lg-pop{animation:none}}
+</style>
+<script>
+/* Thay phần danh sách xổ xuống của mọi <select>; giá trị và sự kiện change vẫn như cũ. */
+(()=>{
+let pop=null,cur=null;
+const pick=t=>t instanceof HTMLSelectElement&&!t.multiple&&t.size<2&&!t.disabled?t:null;
+function close(focus){if(!pop)return;const s=cur;pop.remove();pop=cur=null;s.setAttribute("aria-expanded","false");if(focus)s.focus();}
+function open(s){
+  close();cur=s;pop=document.createElement("div");pop.className="lg-pop";pop.setAttribute("role","listbox");
+  [...s.options].forEach((o,i)=>{if(o.hidden)return;const b=document.createElement("button");b.type="button";b.setAttribute("role","option");b.setAttribute("aria-selected",i===s.selectedIndex);b.textContent=o.textContent;b.disabled=o.disabled;
+    b.onclick=()=>{const changed=s.selectedIndex!==i;s.selectedIndex=i;close(true);if(changed){s.dispatchEvent(new Event("input",{bubbles:true}));s.dispatchEvent(new Event("change",{bubbles:true}));}};pop.append(b);});
+  pop.addEventListener("click",e=>{e.stopPropagation();e.preventDefault();});
+  (s.closest("dialog[open]")||document.body).append(pop);
+  const r=s.getBoundingClientRect(),gap=8,below=innerHeight-r.bottom-gap-10,above=r.top-gap-10;
+  pop.style.minWidth=r.width+"px";pop.style.maxWidth="calc(100vw - 16px)";
+  const up=below<Math.min(pop.scrollHeight+2,220)&&above>below;
+  pop.style.maxHeight=Math.min(320,up?above:below)+"px";
+  pop.style.left=Math.max(8,Math.min(r.left,innerWidth-pop.offsetWidth-8))+"px";
+  pop.style.top=(up?r.top-gap-pop.offsetHeight:r.bottom+gap)+"px";
+  s.setAttribute("aria-expanded","true");
+  const a=pop.querySelector("[aria-selected=true]")||pop.firstChild;if(a)a.focus({preventScroll:false});
+}
+document.addEventListener("mousedown",e=>{const s=pick(e.target);
+  if(s&&e.button===0){e.preventDefault();if(cur===s)close(true);else open(s);}
+  else if(pop&&!pop.contains(e.target))close();},true);
+document.addEventListener("keydown",e=>{
+  if(pop){
+    if(e.key==="Escape"){e.preventDefault();e.stopPropagation();close(true);return;}
+    if(e.key==="Tab"){close(true);return;}
+    const b=[...pop.querySelectorAll("button:not(:disabled)")],i=b.indexOf(document.activeElement);
+    const n={ArrowDown:i+1,ArrowUp:i-1,Home:0,End:b.length-1}[e.key];
+    if(n!==undefined&&b.length){e.preventDefault();b[(n+b.length)%b.length].focus();}
+    return;
+  }
+  const s=pick(e.target);if(s&&["Enter"," ","ArrowDown","ArrowUp"].includes(e.key)){e.preventDefault();open(s);}
+},true);
+addEventListener("scroll",e=>{if(pop&&e.target!==pop)close();},true);
+addEventListener("resize",()=>close());
+addEventListener("hashchange",()=>close());
+})();
+</script>
 </body>
 </html>

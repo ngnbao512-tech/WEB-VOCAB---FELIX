@@ -779,26 +779,23 @@ html[data-theme=dark] #app .security-note p{color:#a8b7ce}
   <p class="md-desc" data-i="ds"></p>
   <div class="md-cta"><button class="md-btn big" data-open><span data-i="go"></span> →</button><button class="md-link" id="mdDemo" data-i="demo"></button></div>
   
-  <div class="md-chips"><div><i>◇</i><span data-i="a1"></span></div><div><i>▣</i><span data-i="a2"></span></div><div><i>⇪</i><span data-i="a3"></span></div><div><i>✎</i><span data-i="a4"></span></div></div>
+  <div class="md-day"><small data-i="wd"></small><div><b id="wdW"></b><span id="wdR"></span></div><p id="wdM"></p><button type="button" id="wdSay" aria-label="speak">🔊</button><button type="button" id="wdNext" aria-label="next">↻</button></div>
  </div>
  <div class="md-scene">
   <svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-   <rect width="600" height="560" fill="#dbeafe"/><rect y="170" width="600" height="390" fill="#e8f2ff"/>
-   <circle cx="100" cy="90" r="40" fill="#fff" stroke="#93c5fd" stroke-width="10"/>
-   <g fill="#fff"><path d="M190 120h100a26 26 0 0 0-22-36a38 38 0 0 0-68 8a18 18 0 0 0-10 28"/><path d="M420 90h110a25 25 0 0 0-28-32a40 40 0 0 0-70 8a16 16 0 0 0-12 24"/></g>
-   <path d="M0 390L120 260L210 350L330 230L450 360L520 290L600 370V560H0Z" fill="#93c5fd"/>
-   <path d="M0 460Q150 390 300 450T600 430V560H0Z" fill="#3b82f6"/>
-   <ellipse cx="300" cy="455" rx="170" ry="36" fill="#1d4ed8"/><ellipse cx="300" cy="440" rx="170" ry="30" fill="#fff"/>
-   <g transform="translate(0 -5)"><g stroke="#0f2a5c" stroke-width="5" stroke-linejoin="round">
-    <path d="M300 250Q240 215 180 240V420Q240 395 300 430Q360 395 420 420V240Q360 215 300 250Z" fill="#fff"/>
-    <path d="M300 250V430" fill="none"/>
-    <path d="M250 430v30h-20M350 430v30h20" fill="none" stroke-linecap="round"/>
-   </g>
-   <g fill="#0f2a5c"><circle cx="250" cy="310" r="12"/><circle cx="350" cy="310" r="12"/></g><g fill="#fff"><circle cx="254" cy="306" r="4"/><circle cx="354" cy="306" r="4"/></g>
-   <path d="M278 345q22 24 44 0" fill="none" stroke="#0f2a5c" stroke-width="5" stroke-linecap="round"/>
-   <g fill="#93c5fd"><ellipse cx="222" cy="342" rx="18" ry="10"/><ellipse cx="378" cy="342" rx="18" ry="10"/></g>
-  </g>
-  </svg>
+<defs><linearGradient id="owlSky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+<rect width="600" height="560" fill="url(#owlSky)"/><g class="md-stars" fill="#fff"><circle cx="70" cy="70" r="4"/><circle cx="160" cy="140" r="3"/><circle cx="250" cy="60" r="3"/><circle cx="420" cy="80" r="4"/><circle cx="520" cy="200" r="3"/><circle cx="90" cy="260" r="3"/><circle cx="540" cy="60" r="3"/><circle cx="350" cy="130" r="2"/></g>
+<path d="M500 90a42 42 0 1 0 40 62a34 34 0 0 1-40-62" fill="#fff"/>
+<path d="M0 470Q150 420 300 465T600 450V560H0Z" fill="#dbeafe"/><rect x="293" y="0" width="14" height="190" rx="7" fill="#4d7c0f"/><path d="M0 170Q300 120 600 165" fill="none" stroke="#7c5a3a" stroke-width="22" stroke-linecap="round"/>
+<g fill="#65a30d"><ellipse cx="70" cy="140" rx="34" ry="14" transform="rotate(-25 70 140)"/><ellipse cx="520" cy="136" rx="34" ry="14" transform="rotate(20 520 136)"/><ellipse cx="200" cy="124" rx="28" ry="12" transform="rotate(15 200 124)"/></g>
+<g transform="translate(125 101) scale(1.75)"><g class="md-owl"><g fill="none" stroke="#a78b6f" stroke-width="30" stroke-linecap="round"><path class="arm a" d="M62 100Q30 62 74 24"/><path class="arm b" d="M138 100Q170 62 126 24"/></g>
+<g stroke="#6b5443" stroke-width="6" stroke-linecap="round"><path d="M68 22l12-10M76 30l14-8M132 22l-12-10M124 30l-14-8"/></g>
+<ellipse cx="100" cy="146" rx="52" ry="50" fill="#a78b6f"/><ellipse cx="100" cy="156" rx="30" ry="30" fill="#f3e6d3"/>
+<g fill="#a78b6f"><ellipse cx="68" cy="190" rx="20" ry="14"/><ellipse cx="132" cy="190" rx="20" ry="14"/></g>
+<circle cx="100" cy="90" r="46" fill="#a78b6f"/><ellipse cx="100" cy="96" rx="37" ry="32" fill="#f3e6d3"/>
+<g fill="#6b5443"><ellipse cx="80" cy="92" rx="15" ry="9" transform="rotate(-28 80 92)"/><ellipse cx="120" cy="92" rx="15" ry="9" transform="rotate(28 120 92)"/><ellipse cx="100" cy="106" rx="8" ry="6"/></g>
+<g fill="#fff"><circle cx="83" cy="90" r="4"/><circle cx="117" cy="90" r="4"/></g><path d="M88 118q12 9 24 0" fill="none" stroke="#6b5443" stroke-width="4" stroke-linecap="round"/></g></g></svg>
+  <div class="md-deco d1" aria-hidden="true">A</div><div class="md-deco d2" aria-hidden="true">文</div><div class="md-deco d3" aria-hidden="true">✦</div>
   <div class="md-float top">你好 · Hello · Ciao</div>
   <div class="md-float side">⇪ Excel / CSV</div>
   <button class="md-flip" id="mdCard"><span><b>serendipity</b><small>/ˌserənˈdɪpəti/</small></span><span><b data-i="m2"></b><small>EN → VI</small></span></button>
@@ -806,7 +803,18 @@ html[data-theme=dark] #app .security-note p{color:#a8b7ce}
    <p>中文<u style="--v:80%"></u></p><p>EN<u style="--v:72%"></u></p><p>IT<u style="--v:55%"></u></p></div>
  </div>
 </div>
-<div class="md-feat" id="md-feat"><article><i>1</i><h3 data-i="s1"></h3><p data-i="d1"></p></article><article><i>2</i><h3 data-i="s2"></h3><p data-i="d2"></p></article><article><i>3</i><h3 data-i="s3"></h3><p data-i="d3"></p></article></div>
+<div class="md-tape"><div><span><s><span data-i="r0"></span></s> → <b><span data-i="r1"></span></b></span><span><s><span data-i="r2"></span></s> → <b><span data-i="r3"></span></b></span><span><s><span data-i="r4"></span></s> → <b><span data-i="r5"></span></b></span><span><s><span data-i="r6"></span></s> → <b><span data-i="r7"></span></b></span><span><s><span data-i="r0"></span></s> → <b><span data-i="r1"></span></b></span><span><s><span data-i="r2"></span></s> → <b><span data-i="r3"></span></b></span><span><s><span data-i="r4"></span></s> → <b><span data-i="r5"></span></b></span><span><s><span data-i="r6"></span></s> → <b><span data-i="r7"></span></b></span></div></div>
+<div class="md-sec md-try"><div><small data-i="r19"></small><h2 data-i="r20"></h2><p data-i="r21"></p></div>
+<div class="md-quiz"><b>serendipity</b><small>/ˌserənˈdɪpəti/</small><button type="button" data-ok="0"><span data-i="r8"></span></button><button type="button" data-ok="1"><span data-i="r9"></span></button><button type="button" data-ok="0"><span data-i="r10"></span></button></div></div>
+<div class="md-sec" id="md-feat"><h2 data-i="r22"></h2><div class="md-st">
+<article><i>1</i><h3 data-i="r26"></h3><p data-i="r27"></p><ul><li><span data-i="r23"></span></li><li><span data-i="r24"></span></li><li><span data-i="r25"></span></li></ul></article>
+<article><i>2</i><h3 data-i="r31"></h3><p data-i="r32"></p><ul><li><span data-i="r28"></span></li><li><span data-i="r29"></span></li><li><span data-i="r30"></span></li></ul></article>
+<article><i>3</i><h3 data-i="r36"></h3><p data-i="r37"></p><ul><li><span data-i="r33"></span></li><li><span data-i="r34"></span></li><li><span data-i="r35"></span></li></ul></article>
+<article><i>4</i><h3 data-i="r41"></h3><p data-i="r42"></p><ul><li><span data-i="r38"></span></li><li><span data-i="r39"></span></li><li><span data-i="r40"></span></li></ul></article></div></div>
+<div class="md-sec md-faq"><h2 data-i="r43"></h2><div><details><summary data-i="r11"></summary><p data-i="r12"></p></details><details><summary data-i="r13"></summary><p data-i="r14"></p></details><details><summary data-i="r15"></summary><p data-i="r16"></p></details><details><summary data-i="r17"></summary><p data-i="r18"></p></details></div></div>
+<div class="md-end"><div><h3 data-i="endT"></h3><p data-i="hs"></p></div><button class="md-btn big" data-open><span data-i="go"></span> →</button></div>
+<div class="md-rail" aria-hidden="true"><small>A+</small><div><b>🦥</b></div></div>
+<div class="md-foot"><b>VOCAB SPACE</b><button type="button" id="mdUp">↑</button></div>
 <div class="md-modal" id="mdModal"><div class="md-form" role="dialog" aria-modal="true"><button type="button" class="md-x" aria-label="close">✕</button><h1 data-i="wel"></h1><p data-i="sub"></p>
    <label for="email" data-i="lu"></label><input id="email" type="text" autocomplete="username" autocapitalize="none">
    <label for="pass" data-i="lp"></label><div class="pw"><input id="pass" type="password" autocomplete="current-password"><button type="button" id="eye" aria-label="show/hide">&#128065;</button></div>
@@ -1107,7 +1115,7 @@ html[data-theme=dark] #app .act-menu .act-item.danger{color:#f87171}
 const T={
 vi:{h1:"Học từ mới,",h2:"nhớ thật lâu.",hs:"Mỗi ngày một từ, một bước xa hơn.",m1:"xin chào",m2:"tình cờ gặp điều may",m3:"cảm ơn",sub:"QUẢN LÝ TỪ VỰNG",kick:"VOCAB SPACE · KHÔNG GIAN TỪ VỰNG CỦA BẠN",jt:"MY VOCAB JOURNEY",q1:"One new word.",q2:"A wider world.",qs:"Mỗi ngày một từ, một bước xa hơn.",f1:"◇ Ba ngôn ngữ",f2:"▣ Theo dõi từ đã thuộc",f3:"⇪ Import Excel / CSV",wel:"CHÀO MỪNG TRỞ LẠI",lu:"Tên đăng nhập",lp:"Mật khẩu",btn:"Đăng nhập",help:"Chưa có tài khoản hoặc quên mật khẩu? Liên hệ quản trị viên.",ct:"VOCAB SPACE",cs:"Học một chút mỗi ngày, nhớ thật lâu.",foot:"Vocab Space · Learn a little, remember a lot.",pu:"Tên đăng nhập",pp:"Nhập mật khẩu",wel:"Chào mừng trở lại",sub:"Đăng nhập để quản lý từ vựng của bạn."},
 en:{h1:"Learn new words,",h2:"remember them longer.",hs:"One word a day, one step further.",m1:"hello",m2:"a happy accident",m3:"thank you",sub:"VOCABULARY MANAGER",kick:"VOCAB SPACE · YOUR WORD SPACE",jt:"MY VOCAB JOURNEY",q1:"One new word.",q2:"A wider world.",qs:"One word a day, one step further.",f1:"◇ Three languages",f2:"▣ Track learned words",f3:"⇪ Excel / CSV import",wel:"WELCOME BACK",lu:"Username",lp:"Password",btn:"Sign in",help:"No account or forgot your password? Contact your administrator.",ct:"VOCAB SPACE",cs:"A little each day, remembered for a long time.",foot:"Vocab Space · Learn a little, remember a lot.",pu:"Username",pp:"Enter password",wel:"Welcome back",sub:"Sign in to manage your vocabulary."}};
-Object.assign(T.vi,{"nf": "Tính năng", "t1": "Học", "t2": "từ mới,", "t3": "nhớ", "t4": "thật lâu", "ds": "Lưu từ tiếng Trung, Anh, Ý vào từng bộ, ôn bằng flashcard và đánh dấu từ đã thuộc để biết mình cần học gì tiếp.", "go": "Bắt đầu học", "demo": "Lật thử một thẻ", "a1": "Ba ngôn ngữ", "a2": "Theo dõi tiến độ", "a3": "Import Excel/CSV", "a4": "Ghi chú riêng", "sc": "Tiến độ (minh hoạ)", "s1": "Gom từ theo bộ", "d1": "Chia từ vựng thành bộ và folder theo chủ đề.", "s2": "Ôn bằng flashcard", "d2": "Lật thẻ, nghe phát âm và đánh dấu đã thuộc.", "s3": "Nhìn thấy tiến bộ", "d3": "Xem số từ đã học của từng bộ."});Object.assign(T.en,{"nf": "Features", "t1": "Learn", "t2": "new words,", "t3": "remember", "t4": "for longer", "ds": "Save Chinese, English and Italian words in sets, review with flashcards and mark what you know.", "go": "Start learning", "demo": "Flip a sample card", "a1": "Three languages", "a2": "Progress tracking", "a3": "Excel/CSV import", "a4": "Private notes", "sc": "Progress (sample)", "s1": "Organise in sets", "d1": "Group words into sets and folders by topic.", "s2": "Review with flashcards", "d2": "Flip, listen and mark words as learned.", "s3": "See your progress", "d3": "Check learned words in every set."});
+Object.assign(T.vi,{"r0": "Học trước quên sau", "r1": "Lật flashcard để ôn lại", "r2": "Từ nằm rải rác", "r3": "Gom theo bộ và folder", "r4": "Không biết đọc sao", "r5": "Bấm loa nghe phát âm", "r6": "Ngại gõ từng từ", "r7": "Import Excel / CSV", "r8": "Sự kiên trì", "r9": "Sự tình cờ may mắn", "r10": "Nỗi nhớ nhà", "r11": "Tôi lấy tài khoản ở đâu?", "r12": "Quản trị viên tạo tài khoản cho bạn.", "r13": "Học được những ngôn ngữ nào?", "r14": "Tiếng Trung (có pinyin), tiếng Anh và tiếng Ý.", "r15": "Đưa danh sách từ có sẵn vào được không?", "r16": "Được, bạn import file Excel hoặc CSV.", "r17": "Note có đồng bộ giữa các máy không?", "r18": "Chưa. Note đang được lưu trong trình duyệt bạn dùng.", "r19": "Thử ngay", "r20": "Bạn đoán được từ này không?", "r21": "Chọn một nghĩa bên cạnh. Sai thì chọn lại.", "r22": "Bốn trạm, đủ để học từ vựng", "r23": "Bộ từ và folder", "r24": "Pinyin tự động", "r25": "Import Excel / CSV", "r26": "Lưu", "r27": "Gom từ theo chủ đề.", "r28": "Lật thẻ", "r29": "Nghe phát âm", "r30": "Đánh dấu đã thuộc", "r31": "Ôn", "r32": "Nhớ lại bằng flashcard.", "r33": "Trang viết liền", "r34": "Đậm, nghiêng, highlight", "r35": "Bảng note nổi", "r36": "Ghi chú", "r37": "Viết lại điều cần nhớ.", "r38": "Tiến độ từng bộ", "r39": "Huy hiệu", "r40": "Từ mới 7 ngày", "r41": "Theo dõi", "r42": "Biết mình đang ở đâu.", "r43": "Bạn hỏi, lười đáp"});Object.assign(T.en,{"r0": "Forget it next day", "r1": "Review with flashcards", "r2": "Words all over the place", "r3": "Sets and folders", "r4": "Unsure how to say it", "r5": "Tap to hear it", "r6": "Tired of typing", "r7": "Import Excel / CSV", "r8": "Persistence", "r9": "A happy accident", "r10": "Homesickness", "r11": "How do I get an account?", "r12": "An administrator creates it for you.", "r13": "Which languages?", "r14": "Chinese (with pinyin), English and Italian.", "r15": "Can I bring my own list?", "r16": "Yes, import an Excel or CSV file.", "r17": "Do notes sync?", "r18": "Not yet. Notes stay in this browser.", "r19": "Try it", "r20": "Can you guess this word?", "r21": "Pick a meaning. Try again if you miss.", "r22": "Four stops for your vocabulary", "r23": "Sets and folders", "r24": "Automatic pinyin", "r25": "Excel / CSV import", "r26": "Collect", "r27": "Group words by topic.", "r28": "Flip cards", "r29": "Pronunciation", "r30": "Mark as learned", "r31": "Review", "r32": "Recall with flashcards.", "r33": "One continuous page", "r34": "Bold, italic, highlight", "r35": "Floating note window", "r36": "Write", "r37": "Keep what matters.", "r38": "Progress per set", "r39": "Badges", "r40": "Weekly new words", "r41": "Track", "r42": "See where you are.", "r43": "Ask the sloth"});T.vi.wd="Từ của ngày";T.en.wd="Word of the day";T.vi.endT="Sẵn sàng học từ đầu tiên hôm nay?";T.en.endT="Ready for today's first word?";Object.assign(T.vi,{"nf": "Tính năng", "t1": "Học", "t2": "từ mới,", "t3": "nhớ", "t4": "thật lâu", "ds": "Lưu từ tiếng Trung, Anh, Ý vào từng bộ, ôn bằng flashcard và đánh dấu từ đã thuộc để biết mình cần học gì tiếp.", "go": "Bắt đầu học", "demo": "Lật thử một thẻ", "a1": "Ba ngôn ngữ", "a2": "Theo dõi tiến độ", "a3": "Import Excel/CSV", "a4": "Ghi chú riêng", "sc": "Tiến độ (minh hoạ)", "s1": "Gom từ theo bộ", "d1": "Chia từ vựng thành bộ và folder theo chủ đề.", "s2": "Ôn bằng flashcard", "d2": "Lật thẻ, nghe phát âm và đánh dấu đã thuộc.", "s3": "Nhìn thấy tiến bộ", "d3": "Xem số từ đã học của từng bộ."});Object.assign(T.en,{"nf": "Features", "t1": "Learn", "t2": "new words,", "t3": "remember", "t4": "for longer", "ds": "Save Chinese, English and Italian words in sets, review with flashcards and mark what you know.", "go": "Start learning", "demo": "Flip a sample card", "a1": "Three languages", "a2": "Progress tracking", "a3": "Excel/CSV import", "a4": "Private notes", "sc": "Progress (sample)", "s1": "Organise in sets", "d1": "Group words into sets and folders by topic.", "s2": "Review with flashcards", "d2": "Flip, listen and mark words as learned.", "s3": "See your progress", "d3": "Check learned words in every set."});
 window.curLang=localStorage.getItem("ui")||"vi";
 function setUi(l){
   window.curLang=l;try{localStorage.setItem("ui",l)}catch(e){}
@@ -2232,6 +2240,115 @@ function dock(on){if(on===win.classList.contains("dock"))return;save();
 new MutationObserver(()=>dock(!page.hidden)).observe(page,{attributes:true,attributeFilter:["hidden"]});
 addEventListener("pagehide",save);
 window.ntReset=()=>{clearTimeout(timer);cur=null;dirty=false;title.value="";body.innerHTML="";win.hidden=true;menu.hidden=true;dock(false);if(window.vsUid)list();};
+})();
+</script>
+<style>
+/* Trang giới thiệu: lớn hơn, nhiều chi tiết và chuyển động hơn */
+#auth{overflow-x:hidden}
+.md-brand{font-size:26px}.md-top a{font-size:16px}
+.md-hero{max-width:1720px;min-height:calc(100vh - 130px);grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,5vw,88px);margin:20px auto 36px}
+.md-hero h2{font-size:clamp(40px,5vw,88px);line-height:1.3}.md-pill{font-size:15px}
+.md-desc{font-size:clamp(17px,1.35vw,22px);max-width:660px}
+.md-btn.big{font-size:19px;padding:20px 38px;position:relative;overflow:hidden}
+.md-btn.big::after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:#ffffff55;transform:skewX(-20deg);animation:md-shine 3.5s infinite}
+.md-link{font-size:17px}.md-chips{grid-template-columns:repeat(2,minmax(0,250px))}.md-chips div{font-size:15px;padding:10px 18px 10px 10px;transition:.25s}.md-chips div:hover{transform:translateY(-4px);background:#dbeafe}
+.md-scene{height:clamp(500px,78vh,780px)}
+.md-owl{animation:md-bob 3.5s ease-in-out infinite alternate}.md-stars{animation:md-twinkle 2s ease-in-out infinite alternate}
+.md-score{width:240px}.md-score u{animation:md-grow 1.4s ease-out both}.md-flip{width:250px;height:122px;rotate:3deg}.md-float{font-size:17px;padding:13px 20px}
+.md-deco{position:absolute;z-index:1;display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:#fff;color:#2563eb;font-size:30px;font-weight:900;box-shadow:0 12px 28px #1d4ed844;animation:md-f 3s ease-in-out infinite alternate}
+.md-deco.d1{left:-28px;top:28px;rotate:-12deg}.md-deco.d2{right:-26px;top:45%;rotate:12deg;animation-delay:-1.5s}.md-deco.d3{left:-24px;top:45%;width:52px;height:52px;background:#2563eb;color:#fff;animation-delay:-.7s}
+.md-tape{margin:10px calc(-1 * clamp(16px,4vw,72px) - 30px);padding:18px 0;background:#1d4ed8;color:#fff;rotate:-1.6deg;overflow:hidden;box-shadow:0 14px 30px #1d4ed844}
+.md-tape>div{display:flex;width:max-content;animation:md-run 30s linear infinite}.md-tape span{padding:0 30px;font-size:17px;white-space:nowrap;opacity:.95}.md-tape b{font-size:25px;margin-right:6px}.md-tape span::after{content:"✦";margin-left:60px;color:#93c5fd}
+.md-feat{max-width:1720px;gap:28px;margin-top:64px}.md-feat article{padding:30px;transition:.3s;display:flex;flex-direction:column}.md-feat article:nth-child(2){background:linear-gradient(160deg,#3b82f6,#1d4ed8);color:#fff;translate:0 -18px}.md-feat article:nth-child(2) p{color:#dbeafe}
+.md-feat article:hover{transform:translateY(-10px) rotate(-1deg);box-shadow:0 24px 48px #1d4ed833}.md-feat h3{font-size:24px;margin:14px 0 8px}
+.mini{margin-top:auto;padding-top:22px;height:100px;display:flex;gap:8px;align-items:center;justify-content:center}
+.tags{flex-wrap:wrap}.tags b{padding:9px 16px;border-radius:99px;background:#dbeafe;color:#1d4ed8;font-size:14px}
+.deck b{display:grid;place-items:center;width:120px;height:80px;border-radius:16px;background:#fff;color:#1d4ed8;font-size:24px;rotate:-7deg;box-shadow:0 10px 22px #0f2a5c44}.deck b+b{rotate:7deg;margin-left:-20px;background:#dbeafe}
+.bars{align-items:flex-end}.bars u{width:11%;height:var(--h);border-radius:8px 8px 3px 3px;background:linear-gradient(#60a5fa,#1d4ed8)}
+.md-end{max-width:1720px;margin:40px auto 0;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:34px 42px;border-radius:32px;color:#fff;background:linear-gradient(120deg,#1e3a8a,#2563eb)}.md-end h3{margin:0;font-size:clamp(24px,2.4vw,38px)}.md-end p{margin:8px 0 0;color:#dbeafe}
+#auth .md-end .md-btn{background:#fff;color:#1d4ed8;box-shadow:0 5px 0 #93c5fd}#auth .md-end .md-btn::after{background:#2563eb22}
+@keyframes md-run{to{transform:translateX(-50%)}}@keyframes md-bob{to{transform:translateY(-12px)}}@keyframes md-twinkle{to{opacity:.3}}@keyframes md-shine{40%,100%{left:120%}}@keyframes md-grow{from{clip-path:inset(0 100% 0 0)}}
+@media(max-width:900px){.md-hero{grid-template-columns:1fr;min-height:0}.md-deco{display:none}.md-scene{height:480px}.md-score{width:200px}.md-flip{width:160px}.md-feat{grid-template-columns:1fr}.md-feat article:nth-child(2){translate:none}}
+@media(prefers-reduced-motion:reduce){.md-owl,.md-stars,.md-tape>div,.md-deco,.md-score u,.md-btn.big::after{animation:none}}
+</style>
+<style>
+.md-tape span{display:flex;gap:10px;align-items:center}.md-tape s{opacity:.65}.md-tape b{font-size:21px}
+.md-sec{max-width:1500px;margin:90px auto 0;scroll-margin-top:20px}.md-sec h2{font-size:clamp(28px,3.4vw,50px);margin:8px 0 22px;text-align:center}
+.md-try{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.md-try h2{text-align:left}.md-try>div:first-child>small{display:inline-block;padding:7px 16px;border-radius:99px;background:#dbeafe;color:#1d4ed8;font-weight:800}.md-try p{color:#475569;font-size:18px}
+.md-quiz{display:flex;flex-direction:column;gap:10px;background:#fff;border-radius:30px;padding:30px;text-align:center;box-shadow:0 24px 60px #1d4ed829}.md-quiz>b{font-size:40px}.md-quiz>small{color:#64748b;margin-bottom:8px}
+.md-quiz button{padding:15px;border-radius:16px;border:2px solid #dbeafe;background:#f8fbff;color:#0f2a5c;font-weight:700;font-size:16px}.md-quiz button:hover{border-color:#2563eb}
+.md-quiz button.yes{background:#2563eb;border-color:#2563eb;color:#fff}.md-quiz button.yes::after{content:" ✓"}.md-quiz button.no{opacity:.45;animation:md-no .3s}
+.md-st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.md-st article{background:#fff;border-radius:28px;padding:26px;border-top:8px solid #2563eb;box-shadow:0 14px 34px #1d4ed81c;transition:.3s}.md-st article:nth-child(even){border-color:#93c5fd;translate:0 24px}.md-st article:hover{transform:translateY(-10px)}
+.md-st i{display:grid;place-items:center;width:46px;height:46px;border-radius:16px;background:#dbeafe;color:#1d4ed8;font-style:normal;font-weight:900;font-size:20px}.md-st h3{font-size:25px;margin:14px 0 4px;display:block}.md-st p{color:#64748b}.md-st ul{list-style:none;padding:14px 0 0;margin:0;border-top:1px dashed #bfdbfe}.md-st li{margin:10px 0;font-weight:600}.md-st li::before{content:"✓ ";color:#2563eb}
+.md-faq{max-width:900px}.md-faq details{background:#fff;border-radius:20px;padding:18px 24px;margin:12px 0;box-shadow:0 8px 22px #1d4ed814}.md-faq summary{cursor:pointer;font-weight:800;font-size:17px}.md-faq p{color:#475569;margin:12px 0 0}
+.md-end{margin-top:80px}.md-foot{display:flex;justify-content:space-between;align-items:center;max-width:1720px;margin:30px auto 0;color:#1d4ed8}.md-foot button{border:0;width:42px;height:42px;border-radius:50%;background:#dbeafe;color:#1d4ed8}
+.md-rail{position:fixed;right:12px;top:30%;height:40%;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:900;color:#1d4ed8;z-index:5;pointer-events:none}.md-rail div{position:relative;flex:1;width:8px;border-radius:9px;background:#dbeafe;border:1px solid #93c5fd;display:flex;justify-content:center}.md-rail b{position:absolute;top:calc(100% - var(--p,0)*100%);translate:0 -50%;font-size:24px}
+@keyframes md-no{50%{translate:8px}}
+@media(max-width:1100px){.md-st{grid-template-columns:1fr 1fr}.md-rail{display:none}}
+@media(max-width:700px){.md-st,.md-try{grid-template-columns:1fr}.md-st article:nth-child(even){translate:none}}
+</style>
+<script>
+(()=>{const a=document.getElementById("auth"),r=a.querySelector(".md-rail");
+a.addEventListener("scroll",()=>r.style.setProperty("--p",a.scrollTop/Math.max(1,a.scrollHeight-a.clientHeight)),{passive:true});
+document.getElementById("mdUp").onclick=()=>a.scrollTo({top:0,behavior:"smooth"});
+a.querySelectorAll(".md-quiz button").forEach(b=>b.onclick=()=>b.classList.add(b.dataset.ok==="1"?"yes":"no"));})();
+</script>
+<div id="slo" aria-hidden="true"><i class="vine"></i><div class="bub" hidden><span></span><button type="button">Đi ngủ 💤</button></div>
+<svg viewBox="0 0 200 210"><g class="body"><g fill="none" stroke="#a78b6f" stroke-width="30" stroke-linecap="round"><path class="arm a" d="M62 100Q30 62 74 24"/><path class="arm b" d="M138 100Q170 62 126 24"/></g>
+<g stroke="#6b5443" stroke-width="6" stroke-linecap="round"><path d="M68 22l12-10M76 30l14-8M132 22l-12-10M124 30l-14-8"/></g>
+<ellipse cx="100" cy="146" rx="52" ry="50" fill="#a78b6f"/><ellipse cx="100" cy="156" rx="30" ry="30" fill="#f3e6d3"/>
+<g fill="#a78b6f"><ellipse cx="68" cy="190" rx="20" ry="14"/><ellipse cx="132" cy="190" rx="20" ry="14"/></g>
+<circle cx="100" cy="90" r="46" fill="#a78b6f"/><ellipse cx="100" cy="96" rx="37" ry="32" fill="#f3e6d3"/>
+<g fill="#6b5443"><ellipse cx="80" cy="92" rx="15" ry="9" transform="rotate(-28 80 92)"/><ellipse cx="120" cy="92" rx="15" ry="9" transform="rotate(28 120 92)"/><ellipse cx="100" cy="106" rx="8" ry="6"/></g>
+<g fill="#fff"><circle cx="83" cy="90" r="4"/><circle cx="117" cy="90" r="4"/></g><path d="M88 118q12 9 24 0" fill="none" stroke="#6b5443" stroke-width="4" stroke-linecap="round"/></g></svg></div>
+<button type="button" id="sloWake" title="Gọi lười dậy" hidden>💤</button>
+<style>
+#slo{position:fixed;z-index:55;top:0;left:0;width:100px;pointer-events:none;translate:var(--x,calc(100vw - 112px)) var(--y,-120px);transition:translate var(--t,4s) ease-in-out}
+#slo[hidden],#sloWake[hidden],#slo .bub[hidden]{display:none}
+#slo svg{display:block;width:100%;pointer-events:auto;cursor:grab;touch-action:none;animation:slo-sway 4s ease-in-out infinite alternate;transform-origin:50% 0;filter:drop-shadow(0 8px 10px #0f2a5c33)}
+#slo .vine{position:absolute;left:calc(50% - 3px);bottom:calc(100% - 14px);width:6px;height:120vh;border-radius:6px;background:repeating-linear-gradient(#65a30d 0 18px,#4d7c0f 18px 24px)}
+#slo.move .arm{animation:slo-arm 1s ease-in-out infinite alternate;transform-box:view-box;transform-origin:100px 100px}#slo.move .arm.b{animation-delay:-1s}
+#slo .bub{position:absolute;top:30px;right:96px;width:170px;padding:10px 12px;border-radius:16px;background:#fff;color:#0f2a5c;font:700 13px/1.4 var(--font);box-shadow:0 10px 26px #0f2a5c33;pointer-events:auto}
+#slo.left .bub{right:auto;left:96px}#slo .bub button{display:block;margin-top:6px;border:0;background:#dbeafe;color:#1d4ed8;border-radius:99px;padding:4px 10px;font-weight:700;cursor:pointer}
+#sloWake{position:fixed;left:14px;bottom:14px;z-index:55;width:40px;height:40px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 16px #0f2a5c33;cursor:pointer}
+@keyframes slo-sway{from{rotate:-6deg}to{rotate:6deg}}@keyframes slo-arm{to{rotate:9deg;translate:0 -8px}}
+@media(max-width:700px){#slo{width:64px}}
+@media(prefers-reduced-motion:reduce){#slo,#slo svg,#slo .arm{transition:none;animation:none!important}}
+.md-rail{display:none}
+.md-day{position:relative;margin-top:30px;max-width:520px;padding:20px 110px 20px 24px;border-radius:26px;background:#ffffffd9;border:1px solid #fff;box-shadow:0 16px 40px #1d4ed826}
+.md-day small{font-weight:800;color:#2563eb}.md-day b{font-size:32px;margin-right:10px}.md-day span{color:#64748b}.md-day p{margin:4px 0 0;font-size:17px;font-weight:600}
+#auth .md-day button{position:absolute;right:66px;top:calc(50% - 22px);width:44px;height:44px;border:0;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-size:18px}#auth .md-day button+button{right:14px;background:#2563eb;color:#fff}
+</style>
+<script>
+(()=>{
+const $=i=>document.getElementById(i);
+const W=[["你好","nǐ hǎo","xin chào","hello","zh-CN"],["serendipity","/ˌserənˈdɪpəti/","tình cờ gặp điều may","a happy accident","en-US"],["grazie","/ˈɡrattsje/","cảm ơn","thank you","it-IT"],["坚持","jiānchí","kiên trì","persist","zh-CN"],["resilient","/rɪˈzɪliənt/","kiên cường","able to recover","en-US"],["piano piano","/ˈpjaːno/","từ từ thôi","slowly, slowly","it-IT"]];
+let n=new Date().getDate()%W.length;
+const word=()=>{const w=W[n];$("wdW").textContent=w[0];$("wdR").textContent=w[1];$("wdM").textContent=w[document.documentElement.lang==="en"?3:2];};
+$("wdNext").onclick=()=>{n=(n+1)%W.length;word();};
+$("wdSay").onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(W[n][0]);u.lang=W[n][4];speechSynthesis.speak(u);}catch(e){}};
+new MutationObserver(word).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});word();
+const s=$("slo"),wake=$("sloWake"),bub=s.querySelector(".bub"),svg=s.querySelector("svg");
+const say=["Từ từ mà chắc nhé!","Học 5 từ rồi ngủ tiếp~","Ôn flashcard chưa đó?","Chậm cũng được, đừng bỏ.","Kéo tôi đi đâu cũng được."];
+let x=innerWidth-112,y=-120,timer,hideT,drag=null;
+function go(nx,ny,sec){x=nx;y=ny;s.style.setProperty("--t",sec+"s");s.style.setProperty("--x",x+"px");s.style.setProperty("--y",y+"px");s.classList.toggle("left",x<innerWidth/2);s.classList.add("move");clearTimeout(hideT);hideT=setTimeout(()=>s.classList.remove("move"),sec*1000);}
+function roam(){
+  clearTimeout(timer);if(s.hidden||drag)return;
+  const w=s.offsetWidth,right=innerWidth-w-8,app=!$("app").hidden&&innerWidth>860;
+  const side=app||Math.random()<.6?right:8, low=Math.max(60,innerHeight-w-130);
+  if(Math.abs(side-x)>40&&y>-100){go(x,-w-20,4);timer=setTimeout(()=>{go(side,-w-20,0);timer=setTimeout(roam,80);},4100);return;}
+  const ny=90+Math.random()*Math.max(0,low-90),sec=Math.max(3,Math.abs(ny-y)/70);
+  go(side,ny,sec);timer=setTimeout(roam,(sec+4+Math.random()*5)*1000);
+}
+function sleep(v){s.hidden=v;wake.hidden=!v;clearTimeout(timer);try{localStorage.setItem("sloSleep",v?"1":"")}catch(e){}if(!v){bub.hidden=true;timer=setTimeout(roam,300);}}
+svg.addEventListener("pointerdown",e=>{clearTimeout(timer);const r=s.getBoundingClientRect();drag={dx:e.clientX-r.left,dy:e.clientY-r.top,sx:e.clientX,sy:e.clientY,moved:false};svg.setPointerCapture(e.pointerId);});
+svg.addEventListener("pointermove",e=>{if(!drag)return;if(Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)>6)drag.moved=true;if(drag.moved)go(Math.max(0,Math.min(innerWidth-s.offsetWidth,e.clientX-drag.dx)),Math.max(0,Math.min(innerHeight-60,e.clientY-drag.dy)),0);});
+svg.addEventListener("pointerup",()=>{if(!drag)return;if(!drag.moved){bub.querySelector("span").textContent=say[Math.random()*say.length|0];bub.hidden=false;setTimeout(()=>bub.hidden=true,4000);}drag=null;timer=setTimeout(roam,6000);});
+svg.addEventListener("pointercancel",()=>{drag=null;timer=setTimeout(roam,3000);});
+bub.querySelector("button").onclick=()=>sleep(true);wake.onclick=()=>sleep(false);
+addEventListener("resize",()=>{if(!drag){y=Math.min(y,innerHeight-100);go(Math.min(x,innerWidth-s.offsetWidth-8),y,0);}});
+let z="";try{z=localStorage.getItem("sloSleep")}catch(e){}
+if(z)sleep(true);else timer=setTimeout(roam,800);
 })();
 </script>
 </body>

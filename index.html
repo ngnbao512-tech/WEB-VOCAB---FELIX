@@ -413,6 +413,36 @@ html[data-theme=dark] #app .security-note{background:#292a2c;border-color:#54483
 @media(max-width:600px){#app .personal-card{padding:16px}#app .personal-fields-three{grid-template-columns:1fr}#app .personal-profile-row{grid-template-columns:76px minmax(0,1fr)}#app .personal-avatar-wrap{width:72px;height:72px}}
 
 
+
+/* Personal profile refresh: cleaner dashboard-style profile */
+#app .personal-hero{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;padding:26px 28px;margin:0 0 20px;border:1px solid rgba(96,165,250,.22);border-radius:24px;background:radial-gradient(circle at 88% 15%,rgba(96,165,250,.22),transparent 32%),linear-gradient(120deg,rgba(239,246,255,.96),rgba(248,250,252,.94));box-shadow:0 14px 36px rgba(30,64,175,.07)}
+#app .personal-hero .personal-kicker{margin:0 0 8px;color:#2563eb;letter-spacing:.16em}
+#app .personal-hero .personal-title{margin:0;font-size:clamp(28px,3vw,38px);font-weight:750;letter-spacing:-.045em}
+#app .personal-hero-copy>p{margin:8px 0 0;color:#64748b;font-size:13px}
+#app .personal-hero-chip{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid rgba(255,255,255,.9);border-radius:17px;background:rgba(255,255,255,.72);box-shadow:0 8px 22px rgba(30,64,175,.08);min-width:230px}
+#app .personal-hero-chip>span:last-child{display:grid;gap:3px}#app .personal-hero-chip b{font-size:14px;color:#1e3a8a}#app .personal-hero-chip small{font-size:10px;color:#64748b;line-height:1.4}
+#app .personal-hero-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#60a5fa,#2563eb);color:white;font-size:20px;box-shadow:0 7px 16px rgba(37,99,235,.24)}
+#app .personal-grid{grid-template-columns:minmax(0,1.25fr) minmax(320px,.85fr);gap:20px}
+#app .personal-card{min-height:0;padding:24px;border-radius:22px;box-shadow:0 8px 28px rgba(15,23,42,.045)}
+#app .personal-card-head{border:0;margin-bottom:20px;padding-bottom:0}
+#app .personal-number{width:34px;height:34px;border-radius:12px;background:#eaf2ff;color:#2563eb}
+#app .personal-card-head h2{font-size:19px;font-weight:750}
+#app .personal-avatar-wrap{width:94px;height:94px;border:2px solid #dbeafe;background:linear-gradient(135deg,#eff6ff,#dbeafe)}
+#app .personal-card input,#app .personal-card textarea{height:46px;border-color:var(--bd);border-radius:12px;font-size:13px}
+#app .personal-card input:focus,#app .personal-card textarea:focus{border-color:#60a5fa;box-shadow:0 0 0 4px rgba(59,130,246,.1)}
+#app .personal-primary{height:46px;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#2563eb);box-shadow:0 8px 18px rgba(37,99,235,.2);font-size:13px}
+#app .personal-language-setting{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;margin-top:14px;border:1px solid var(--bd);border-radius:14px;background:var(--bg)}
+#app .personal-language-setting>div:first-child{display:grid;gap:3px}#app .personal-language-setting b{font-size:12px}#app .personal-language-setting small{font-size:10px;color:var(--mu)}
+#app .personal-language-options{display:flex;gap:5px;padding:4px;border:1px solid var(--bd);border-radius:99px;background:var(--card);flex:none}
+#app .personal-language-options button{padding:7px 10px;border:0;border-radius:99px;background:transparent;color:var(--mu);font-size:11px;font-weight:800;cursor:pointer}
+#app .personal-language-options button.active{background:#2563eb;color:white;box-shadow:0 3px 8px rgba(37,99,235,.2)}
+#app .password-card{background:linear-gradient(180deg,var(--card),var(--bg));}
+html[data-theme=dark] #app .personal-hero{background:radial-gradient(circle at 88% 15%,rgba(59,130,246,.2),transparent 32%),linear-gradient(120deg,#17263c,#111c2e);border-color:var(--bd)}
+html[data-theme=dark] #app .personal-hero-copy>p,html[data-theme=dark] #app .personal-hero-chip small{color:#a8b7ce}
+html[data-theme=dark] #app .personal-hero-chip{background:rgba(255,255,255,.06);border-color:var(--bd)}html[data-theme=dark] #app .personal-hero-chip b{color:#bfdbfe}
+html[data-theme=dark] #app .personal-language-setting{background:rgba(255,255,255,.03)}
+@media(max-width:760px){#app .personal-hero{align-items:flex-start;flex-direction:column;padding:21px}#app .personal-hero-chip{width:100%;box-sizing:border-box}#app .personal-grid{grid-template-columns:1fr}#app .personal-language-setting{align-items:flex-start;flex-direction:column}#app .personal-language-options{width:100%;box-sizing:border-box}#app .personal-language-options button{flex:1}}
+
 /* Home quick notes area */
 #app .home-notes-panel{margin-top:18px;padding:20px}
 #app .home-note-compose{display:flex;gap:10px;align-items:stretch;margin:12px 0 14px}
@@ -936,7 +966,7 @@ html[data-theme=dark] #app .grammar-item.active{background:var(--sel)}
   <div class="pm-head"><span class="pm-av" id="pmAv"></span><div><b id="pmName"></b></div></div>
   <div class="pm-group">
    <button type="button" class="pm-row" id="profilePersonal"><span class="pm-ic i-per"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="pm-t">Thông tin cá nhân</span><span class="pm-go">›</span></button>
-   <div class="pm-lang-row"><span class="pm-lang-label">Ngôn ngữ giao diện</span><b style="margin-left:auto;font-size:12px;color:var(--mu)">Tiếng Việt</b></div>
+   <div class="pm-lang-row"><span class="pm-lang-label">Ngôn ngữ giao diện</span><span class="pm-lang-switch" role="group" aria-label="Interface language"><button type="button" class="pm-lang-btn" id="pmLangEn" data-lang="en" aria-label="English">EN</button><button type="button" class="pm-lang-btn" id="pmLangVi" data-lang="vi" aria-label="Tiếng Việt">VI</button></span></div>
    <button type="button" class="pm-row" id="profileTheme"><span class="pm-ic i-th" id="profileThemeIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8 8 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg></span><span class="pm-t" id="profileThemeLabel">Chế độ tối</span><span class="sw"><i></i></span></button>
   </div>
   <button type="button" class="pm-row pm-out signout" id="profileLogout"><span class="pm-ic i-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3M13 4h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/></svg></span><span class="pm-t">Đăng xuất</span></button>
@@ -1071,7 +1101,10 @@ html[data-theme=dark] #app .grammar-item.active{background:var(--sel)}
  </div>
 </section>
 <section id="pPersonal" hidden>
-  <div class="personal-kicker">HỒ SƠ CÁ NHÂN</div><h1 class="personal-title">Thông tin cá nhân</h1>
+  <div class="personal-hero">
+    <div class="personal-hero-copy"><span class="personal-kicker">TÀI KHOẢN CỦA BẠN</span><h1 class="personal-title">Thông tin cá nhân</h1><p>Quản lý hồ sơ, tùy chỉnh trải nghiệm và bảo mật tài khoản của bạn.</p></div>
+    <div class="personal-hero-chip"><span class="personal-hero-icon">✦</span><span><b id="personalHeroName">Xin chào!</b><small>Vui lòng cập nhật thông tin để hoàn thiện hồ sơ</small></span></div>
+  </div>
   <div class="personal-grid">
     <section class="personal-card">
       <header class="personal-card-head"><span class="personal-number">01</span><div><h2>Hồ sơ của tôi</h2><p>Thông tin cơ bản và liên hệ</p></div><span class="personal-head-icon"><svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span></header>
@@ -1084,6 +1117,7 @@ html[data-theme=dark] #app .grammar-item.active{background:var(--sel)}
         <label>Email<input id="personalEmail" type="email" readonly></label>
       </div>
       <label class="personal-bio-label">Giới thiệu<textarea id="personalBio" maxlength="1000" placeholder="Chia sẻ ngắn về mục tiêu học tập của bạn..."></textarea><small><span id="personalBioCount">0</span>/1.000 ký tự</small></label>
+      <div class="personal-language-setting"><div><b>Ngôn ngữ giao diện</b><small>Áp dụng cho menu, nút và nội dung hệ thống</small></div><div class="personal-language-options"><button type="button" id="personalLangEn" data-lang="en">EN · English</button><button type="button" id="personalLangVi" data-lang="vi">VI · Tiếng Việt</button></div></div>
       <button class="personal-primary" id="savePersonal" type="button"><svg class="ui-icon" viewBox="0 0 24 24"><path d="M5 4h12l3 3v13H4V4zM8 4v6h8V4M8 20v-6h8v6"/></svg> Lưu thông tin cá nhân</button><div class="personal-feedback" id="personalFeedback" role="status"></div>
     </section>
     <section class="personal-card password-card">
@@ -1408,7 +1442,8 @@ $("profileTrigger").onclick = e => { e.stopPropagation(); toggleProfileMenu(); }
 document.addEventListener("click", e => { if (!e.target.closest(".prof")) toggleProfileMenu(false); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") { toggleProfileMenu(false); $("profileInfo").hidden = true; } });
 $("profileTheme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
-function syncProfileLanguage(){const lang=window.curLang||"vi";["vi","en"].forEach(l=>$("pmLang"+(l==="vi"?"Vi":"En"))?.classList.toggle("active",lang===l));}
+function syncProfileLanguage(){const lang=window.curLang||"vi";["vi","en"].forEach(l=>{const a=$("pmLang"+(l==="vi"?"Vi":"En")),b=$("personalLang"+(l==="vi"?"Vi":"En"));a?.classList.toggle("active",lang===l);b?.classList.toggle("active",lang===l);});}
+["pmLangEn","pmLangVi","personalLangEn","personalLangVi"].forEach(id=>{const b=$(id);if(b)b.onclick=()=>{setUi(b.dataset.lang);syncProfileLanguage();};});
 
 $("profilePersonal").onclick = () => { toggleProfileMenu(false); go("personal"); loadPersonalForm(); };
 $("closeProfileInfo").onclick = () => $("profileInfo").hidden = true;
@@ -1417,13 +1452,16 @@ $("profileLogout").onclick = () => doLogout();
 
 function profileStorageKey(){ return "vocabSpaceProfile_"+(uid||"guest"); }
 function getPersonalData(){try{return JSON.parse(localStorage.getItem(profileStorageKey())||"{}")}catch(e){return {}}}
+function displayNameFor(user=auth.currentUser){const d=getPersonalData();return (d.name||user?.displayName||"").trim()||(window.curLang==="en"?"there":"bạn");}
+function syncDisplayName(){const user=auth.currentUser,name=displayNameFor(user),full=getPersonalData().name||user?.displayName||"";$("who").textContent=full|| (window.curLang==="en"?"Set your name":"Thiết lập tên");$("dHi").textContent=name;$("pmName").textContent=$("who").textContent;$("personalHeroName").textContent=(window.curLang==="en"?"Welcome, ":"Xin chào, ")+name;const initials=(full||"?").trim().split(/\s+/).slice(-2).map(x=>x[0]).join("").toUpperCase();$("av").textContent=initials;$("pmAv").textContent=initials;$("cfgWho").textContent=$("who").textContent;}
+
 function loadPersonalForm(){
   const u=auth.currentUser, d=getPersonalData(), username=(u?.email||"").split("@")[0];
-  $("personalName").value=d.name||u?.displayName||$("who").textContent||"";
+  $("personalName").value=d.name||u?.displayName||"";
   $("personalUsername").value=username; $("personalEmail").value=u?.email||"";
   $("personalBirthday").value=d.birthday||""; $("personalBio").value=d.bio||"";
   $("personalBioCount").textContent=($("personalBio").value||"").length;
-  const avatar=d.avatar||""; $("personalAvatar").src=avatar; $("personalAvatarFallback").textContent=($("personalName").value||"NB").trim().split(/\s+/).slice(-2).map(x=>x[0]).join("").toUpperCase();
+  const avatar=d.avatar||""; if(avatar)$("personalAvatar").src=avatar;else $("personalAvatar").removeAttribute("src"); $("personalAvatarFallback").textContent=($("personalName").value||"NB").trim().split(/\s+/).slice(-2).map(x=>x[0]).join("").toUpperCase(); syncProfileLanguage(); syncDisplayName();
   $("personalFeedback").textContent=""; $("passwordFeedback").textContent="";
 }
 $("personalBio").addEventListener("input",()=>$("personalBioCount").textContent=$("personalBio").value.length);
@@ -1432,7 +1470,7 @@ $("removePersonalAvatar").onclick=()=>{$("personalAvatar").removeAttribute("src"
 $("savePersonal").onclick=async()=>{
   const {phone, parentPhone, ...savedProfile}=getPersonalData();
   const d={...savedProfile,name:$("personalName").value.trim(),birthday:$("personalBirthday").value,bio:$("personalBio").value,avatar:$("personalAvatar").getAttribute("src")||""};
-  try{localStorage.setItem(profileStorageKey(),JSON.stringify(d));if(auth.currentUser&&d.name)await updateProfile(auth.currentUser,{displayName:d.name});$("who").textContent=d.name||$("who").textContent;$("dHi").textContent=$("who").textContent;$("av").textContent=($("who").textContent||"?")[0].toUpperCase();$("personalFeedback").textContent="Đã lưu thông tin cá nhân.";}catch(e){$("personalFeedback").textContent="Không thể lưu: "+(e.message||e.code);}
+  try{localStorage.setItem(profileStorageKey(),JSON.stringify(d));if(auth.currentUser)await updateProfile(auth.currentUser,{displayName:d.name||null});syncDisplayName();$("personalAvatarFallback").textContent=(d.name||"NB").trim().split(/\s+/).slice(-2).map(x=>x[0]).join("").toUpperCase();$("personalFeedback").textContent=window.curLang==="en"?"Profile saved successfully.":"Đã lưu thông tin cá nhân.";}catch(e){$("personalFeedback").textContent="Không thể lưu: "+(e.message||e.code);}
 };
 $("passwordForm").addEventListener("submit",async e=>{
   e.preventDefault();const current=$("currentPassword").value,nw=$("newPassword").value,cf=$("confirmPassword").value,u=auth.currentUser;
@@ -1449,11 +1487,8 @@ onAuthStateChanged(auth, user => {
   $("auth").hidden = !!user;
   $("app").hidden = !user;
   if (!user) { words = []; sets = []; folders = []; grammarItems = []; assignmentItems=[]; mistakeItems=[]; studyTasks=[]; return; }
-  const loginUsername = (user.email || "").split("@")[0];
-  $("who").textContent = getPersonalData().name || user.displayName || loginUsername;
-  $("dHi").textContent = loginUsername || $("who").textContent || "bạn";
-  $("av").textContent = ($("who").textContent || "?")[0].toUpperCase();
-  $("cfgWho").textContent = $("who").textContent; pageHistory = []; page = "dash"; go("dash");
+  syncDisplayName(); syncProfileLanguage();
+  pageHistory = []; page = "dash"; go("dash");
   unsub = onSnapshot(query(col(), orderBy("createdAt", "desc")), snap => {
     words = snap.docs.map(d => ({ id: d.id, ...d.data() }));
     renderAll();
@@ -1511,7 +1546,7 @@ $("fbSend").onclick = async () => {
 let stRole="student",stProfiles=[],stPres={},gSets=[],gWords=[],stConvos=[],stActive=null,stUnsub=[],stMsgUnsub=null,stHb=null,stLastAct=Date.now(),adminTab="dash",adQ="",adStat="all",vQ="",vStu="",vOpen=null,stSeen=null,adShares=[];
 const cvSrc={a:[],b:[]};
 const isStaff=()=>isAdmin()||stRole==="teacher";
-const myName=()=>(auth.currentUser?.email||"").split("@")[0];
+const myName=()=>{const d=getPersonalData();return (d.name||auth.currentUser?.displayName||"Người học").trim();};
 const nameOf=u=>(stProfiles.find(p=>p.id===u)||{}).username||String(u).slice(0,6);
 const dmId=u=>"dm_"+u;
 const stateOf=u=>{const p=stPres[u];if(!p||Date.now()-p.lastSeen>90000)return"offline";return p.state==="away"?"away":"online";};
@@ -2113,7 +2148,7 @@ function renderAll() {
   const backBtn = $("backBtn"); if (backBtn) { backBtn.hidden = pageHistory.length === 0; backBtn.disabled = pageHistory.length === 0; }
   
   const t = words.length, l = words.filter(w => w.learned).length;
-  if (!$("dHi").textContent) $("dHi").textContent = (auth.currentUser?.email || "").split("@")[0] || $("who").textContent || "bạn";
+  if (!$("dHi").textContent) $("dHi").textContent = displayNameFor();
   const chosen = $("dashSetSelect")?.value || "all";
   const opts = $("dashSetSelect");
   if (opts) {
@@ -2147,8 +2182,8 @@ function renderHomeExtra(){
   const now=new Date(), h=now.getHours(), put=(i,t)=>{$(i).textContent=t;};
   const days=[...Array(7)].map((_,i)=>{const d=new Date(now);d.setDate(d.getDate()-6+i);const k=d.toDateString();return{d,n:words.filter(w=>new Date(w.createdAt||0).toDateString()===k).length};});
   const today=days[6].n, week=days.reduce((t,x)=>t+x.n,0), done=words.filter(w=>w.learned).length, left=words.length-done;
-  put("hxDate",now.toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"long"}));
-  put("hxHello",h<11?"Chào buổi sáng":h<18?"Chào buổi chiều":"Chào buổi tối");
+  put("hxDate",now.toLocaleDateString(window.curLang==="en"?"en-US":"vi-VN",{weekday:"long",day:"numeric",month:"long"}));
+  put("hxHello",window.curLang==="en"?"Welcome":"Xin chào"); put("dHi",displayNameFor()); if($("personalHeroName"))$("personalHeroName").textContent=(window.curLang==="en"?"Welcome, ":"Xin chào, ")+displayNameFor();
   put("hxC1","📚 "+sets.length+" bộ từ");put("hxC2","✓ "+done+" đã thuộc");put("hxC3","◷ "+left+" chưa thuộc");
   put("hxGoal",Math.min(today,5)+"/5 từ mới");$("hxBar").style.setProperty("--v",Math.min(today,5)*20+"%");
   put("hxNext",left?"Ôn "+left+" từ chưa thuộc":words.length?"Bạn đã thuộc hết!":"Bắt đầu kho từ vựng");
@@ -2336,7 +2371,7 @@ setTheme(th);
  'Hoạt động mới trong không gian học tập của bạn.':'Recent activity in your learning space.','Xóa tất cả':'Clear all','Sắp xếp các bộ từ vựng theo chủ đề.':'Organize vocabulary sets by topic.','＋ Tạo folder':'＋ Create folder','Theo dõi mức độ ghi nhớ từ vựng của bạn.':'Track how well you remember vocabulary.','Tiến độ theo bộ từ vựng':'Progress by vocabulary set','Bạn có thể cập nhật trạng thái học ngay tại đây.':'You can update your learning status here.','Danh sách từ cần ôn':'Words to review','Các từ chưa được đánh dấu đã học.':'Words not yet marked as learned.',
  'Chỉ mình bạn thấy. Ghi lại những việc cần nhớ, ghim việc quan trọng lên đầu.':'Only you can see these. Write down things to remember and pin important notes to the top.','Nhắc vào ngày':'Remind me on','＋ Thêm ghi chú':'＋ Add note','Cần nhớ':'To remember','Đã xong':'Completed','Xóa ghi chú?':'Delete note?','Bạn có chắc muốn xóa ghi chú này không?':'Are you sure you want to delete this note?','Hủy':'Cancel','Xóa ghi chú':'Delete note',
  'Mới nhất':'Newest','Tên A–Z':'Name A–Z','Mức độ học':'Learning level','Tất cả':'All','Tiếng Anh':'English','Tiếng Trung':'Chinese','Tiếng Ý':'Italian',
- 'Hồ sơ của tôi':'My profile','Thông tin cơ bản và liên hệ':'Basic information and contact','Tải lên':'Upload','Xoá ảnh':'Remove photo','Xóa ảnh':'Remove photo','Họ và tên':'Full name','Tên đăng nhập':'Username','Ngày sinh':'Date of birth','Email':'Email','Giới thiệu':'About me','Lưu thông tin cá nhân':'Save personal information','Đổi mật khẩu':'Change password','Bảo vệ tài khoản của bạn':'Protect your account','Mật khẩu hiện tại':'Current password','Mật khẩu mới':'New password','Nhập lại mật khẩu mới':'Confirm new password','Không chia sẻ mật khẩu. Sau khi đổi, hãy dùng mật khẩu mới ở lần đăng nhập tiếp theo.':'Do not share your password. After changing it, use your new password the next time you sign in.',
+ 'Hồ sơ của tôi':'My profile','Thông tin cơ bản và liên hệ':'Basic information and contact','TÀI KHOẢN CỦA BẠN':'YOUR ACCOUNT','Quản lý hồ sơ, tùy chỉnh trải nghiệm và bảo mật tài khoản của bạn.':'Manage your profile, customise your experience and secure your account.','Ngôn ngữ giao diện':'Interface language','Áp dụng cho menu, nút và nội dung hệ thống':'Applies to menus, buttons and system content','Xin chào!':'Hello!','Vui lòng cập nhật thông tin để hoàn thiện hồ sơ':'Update your details to complete your profile','Tải lên':'Upload','Xoá ảnh':'Remove photo','Xóa ảnh':'Remove photo','Họ và tên':'Full name','Tên đăng nhập':'Username','Ngày sinh':'Date of birth','Email':'Email','Giới thiệu':'About me','Lưu thông tin cá nhân':'Save personal information','Đổi mật khẩu':'Change password','Bảo vệ tài khoản của bạn':'Protect your account','Mật khẩu hiện tại':'Current password','Mật khẩu mới':'New password','Nhập lại mật khẩu mới':'Confirm new password','Không chia sẻ mật khẩu. Sau khi đổi, hãy dùng mật khẩu mới ở lần đăng nhập tiếp theo.':'Do not share your password. After changing it, use your new password the next time you sign in.',
  'Cài đặt':'Settings','Giao diện':'Appearance','Sáng':'Light','Tối':'Dark','Tài khoản':'Account','Tên đăng nhập:':'Username:','Đổi tên':'Rename','Xóa bộ':'Delete set','Danh sách':'List','Flashcard':'Flashcards','Import Excel/CSV':'Import Excel/CSV','Xuất CSV':'Export CSV','Chưa thuộc':'Not learned','Đã thuộc':'Learned','＋ Thêm từ':'＋ Add word','Bấm vào ô để chỉnh sửa trực tiếp. Thay đổi sẽ tự động lưu.':'Click a cell to edit it. Changes are saved automatically.','⇄ Trộn thẻ':'⇄ Shuffle cards','Bấm vào thẻ hoặc nhấn Space để lật · ← chưa thuộc · → đã thuộc':'Click a card or press Space to flip · ← not learned · → learned','🔊 Phát âm':'🔊 Pronounce','Đã thuộc ✓':'Learned ✓','Hoàn thành lượt học!':'Study session complete!','Học lại':'Study again','Tạo bộ từ vựng':'Create vocabulary set','Ngôn ngữ':'Language','Folder (tuỳ chọn)':'Folder (optional)','Không thuộc folder':'No folder','Tạo':'Create','Quay lại':'Back',
  'Tạo vocabulary':'Create vocabulary','Lưu thông tin':'Save information','Chưa có ghi chú nào. Hãy ghi lại điều bạn muốn nhớ nhé.':'No notes yet. Write down something you want to remember.','Không tìm thấy ghi chú phù hợp.':'No matching notes found.','Chưa có ghi chú nào đã hoàn thành.':'No completed notes yet.','Chưa có ghi chú nào cần nhớ.':'No notes to remember yet.','Không đặt ngày nhắc':'No reminder date set','Đã ghim':'Pinned','Bỏ ghim':'Unpin','Ghim lên đầu':'Pin to top','Khôi phục':'Restore','Xóa':'Delete','Đã xong':'Done',
  'Chào mừng trở lại':'Welcome back','Đăng nhập':'Sign in','Mật khẩu':'Password','Vui lòng nhập tên đăng nhập và mật khẩu.':'Please enter your username and password.','Sai tên đăng nhập hoặc mật khẩu.':'Incorrect username or password.','Đăng nhập thất bại.':'Sign-in failed.','Đã thêm từ vựng':'Vocabulary added','Đã tạo bộ từ vựng':'Vocabulary set created','Lưu thất bại':'Save failed','Thêm từ thất bại':'Could not add word','Đang lọc theo folder:':'Filtering by folder:','✕ Bỏ lọc':'✕ Clear filter',
@@ -2354,7 +2389,7 @@ setTheme(th);
  function tr(s){if(dict[s]!==undefined)return dict[s];for(const [re,to] of rx)if(re.test(s))return s.replace(re,to);return s;}
  function translateNode(n){if(!n||n.nodeType!==3)return;const raw=originals.get(n)??n.nodeValue;if(!originals.has(n))originals.set(n,raw);const next=window.curLang==='en'?tr(raw):raw;if(n.nodeValue!==next)n.nodeValue=next;}
  function walk(root){if(root.nodeType===3){translateNode(root);return;}if(root.nodeType!==1&&root.nodeType!==9)return; if(root.nodeType===1&&root.matches('script,style,textarea,input,[contenteditable="true"]'))return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode())translateNode(n);if(root.querySelectorAll){root.querySelectorAll('input[placeholder],textarea[placeholder],input[aria-label],button[title]').forEach(e=>{for(const a of ['placeholder','aria-label','title'])if(e.hasAttribute(a)){const key='i18nOriginal'+a.split('-').map(part=>part.charAt(0).toUpperCase()+part.slice(1)).join('');if(!e.dataset[key])e.dataset[key]=e.getAttribute(a);e.setAttribute(a,window.curLang==='en'?tr(e.dataset[key]):e.dataset[key]);}})}}
- const oldSet=window.setUi;window.setUi=function(lang){if(oldSet)oldSet(lang);window.curLang=lang;document.documentElement.lang=lang;translating=true;walk(document.getElementById('app')||document.body);walk(document.getElementById('auth')||document.body);translating=false;};
+ const oldSet=window.setUi;window.setUi=function(lang){if(oldSet)oldSet(lang);window.curLang=lang;document.documentElement.lang=lang;translating=true;walk(document.getElementById('app')||document.body);walk(document.getElementById('auth')||document.body);translating=false;try{if(typeof syncProfileLanguage==='function')syncProfileLanguage();if(typeof syncDisplayName==='function'&&window.vsUid)syncDisplayName();if(typeof renderHomeExtra==='function'&&window.vsUid)renderHomeExtra();}catch(e){console.warn('Language refresh:',e);}};
  const observer=new MutationObserver(ms=>{if(translating)return;for(const m of ms){if(m.type==='childList')m.addedNodes.forEach(n=>walk(n));else if(m.type==='characterData')translateNode(m.target);}});observer.observe(document.body,{subtree:true,childList:true});
  document.addEventListener('DOMContentLoaded',()=>window.setUi(window.curLang||'vi'));
  window.addEventListener('load',()=>window.setUi(window.curLang||'vi'));

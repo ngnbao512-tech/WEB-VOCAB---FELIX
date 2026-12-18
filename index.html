@@ -5401,7 +5401,7 @@ html[data-theme=dark] #app #pDash .hx-hero{background:#172949;border-color:#ffff
 <script type="module">
 // ===== Gemini AI (Firebase AI Logic) — tách riêng, không ảnh hưởng code cũ =====
 // >>> CẦN ĐIỀN: Site key reCAPTCHA v3 dùng cho App Check (xem hướng dẫn) <<<
-const RECAPTCHA_SITE_KEY = "6LeKyUouAAAAADLYYyAbOeChxBpVdKp4S47SBmvW";
+const RECAPTCHA_SITE_KEY = "6Lemp0ouAAAAAGMp88YeTvCnoUJuCqaUnLQwD2Fm";
 // >>> Tên model: kiểm tra tại firebase.google.com/docs/ai-logic/models rồi đổi nếu cần <<<
 const AI_MODEL = "gemini-4-hydrogen";
 const SDK = "12.5.0";
@@ -5435,7 +5435,7 @@ async function getModels() {
   if (["localhost", "127.0.0.1"].includes(location.hostname)) self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
   const app = appM.initializeApp(AI_FIREBASE_CONFIG, "vs-ai");
   checkM.initializeAppCheck(app, {
-    provider: new checkM.ReCaptchaV3Provider(RECAPTCHA_SITE_KEY),
+    provider: new checkM.ReCaptchaEnterpriseProvider(RECAPTCHA_SITE_KEY),
     isTokenAutoRefreshEnabled: true
   });
   const ai = aiM.getAI(app, { backend: new aiM.GoogleAIBackend() });
